@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "email": "example@gmail.com",
+      "name": "ahmed mohamed",
+      "id": 1
+    },
+    {
+      "email": "user@gmail.com",
+      "password": "$2a$10$O.q2tOuMDwh9YCMNkkk7DuDhxHRmTxZqK2nJ0O5GxrL9eilL5JWtO",
+      "name": "omar mohamed",
+      "id": 2
+    }
+  ]
+}
